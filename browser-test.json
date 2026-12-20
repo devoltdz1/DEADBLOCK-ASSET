@@ -1,0 +1,72 @@
+{
+  "loaded": [
+    {
+      "file": "models/architecture/wall_solid.glb",
+      "clips": []
+    },
+    {
+      "file": "models/architecture/wall_door.glb",
+      "clips": []
+    },
+    {
+      "file": "models/architecture/wall_window.glb",
+      "clips": []
+    },
+    {
+      "file": "models/architecture/roller_shutter.glb",
+      "clips": []
+    },
+    {
+      "file": "models/props/concrete_barrier.glb",
+      "clips": []
+    },
+    {
+      "file": "models/props/timber_barricade.glb",
+      "clips": []
+    },
+    {
+      "file": "models/props/supply_crate.glb",
+      "clips": []
+    },
+    {
+      "file": "models/props/fuel_drum.glb",
+      "clips": []
+    },
+    {
+      "file": "models/props/portable_generator.glb",
+      "clips": []
+    },
+    {
+      "file": "models/props/abandoned_sedan.glb",
+      "clips": []
+    },
+    {
+      "file": "models/props/street_lamp.glb",
+      "clips": []
+    },
+    {
+      "file": "models/weapons/scavenger_carbine.glb",
+      "clips": []
+    },
+    {
+      "file": "models/weapons/warden_shotgun.glb",
+      "clips": []
+    },
+    {
+      "file": "models/weapons/sidearm.glb",
+      "clips": []
+    },
+    {
+      "file": "models/infected/worker_infected.glb",
+      "clips": [
+        "Attack",
+        "Fall",
+        "Idle",
+        "Run",
+        "Walk"
+      ]
+    }
+  ],
+  "pageErrors": [],
+  "test": "Headless Chromium 131, WebGL2 software renderer, Three.js r170: loaded each final GLB through GLTFLoader into preview scene."
+}
